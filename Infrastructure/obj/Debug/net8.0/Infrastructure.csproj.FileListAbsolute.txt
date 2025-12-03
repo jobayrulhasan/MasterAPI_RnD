@@ -1,0 +1,14 @@
+C:\Latest project\Core_API_Project_New\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Latest project\Core_API_Project_New\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Latest project\Core_API_Project_New\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Latest project\Core_API_Project_New\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Latest project\Core_API_Project_New\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

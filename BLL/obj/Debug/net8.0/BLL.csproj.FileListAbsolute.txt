@@ -1,0 +1,15 @@
+C:\Latest project\Core_API_Project_New\BLL\bin\Debug\net8.0\BLL.deps.json
+C:\Latest project\Core_API_Project_New\BLL\bin\Debug\net8.0\BLL.dll
+C:\Latest project\Core_API_Project_New\BLL\bin\Debug\net8.0\BLL.pdb
+C:\Latest project\Core_API_Project_New\BLL\bin\Debug\net8.0\Infrastructure.dll
+C:\Latest project\Core_API_Project_New\BLL\bin\Debug\net8.0\Infrastructure.pdb
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.csproj.AssemblyReference.cache
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.AssemblyInfoInputs.cache
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.AssemblyInfo.cs
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.csproj.CoreCompileInputs.cache
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.csproj.Up2Date
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.dll
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\refint\BLL.dll
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\BLL.pdb
+C:\Latest project\Core_API_Project_New\BLL\obj\Debug\net8.0\ref\BLL.dll
